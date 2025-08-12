@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+    <link rel="stylesheet" href="form.css">
+    <link rel="stylesheet" href="button.css">
+</head>
+<body>
+ <div class="container">
+        <h2>Sign Up</h2>
+        <form action="SignupServlet" method="post" onsubmit="return validateForm()">
+            <label for="fullname">Full Name:</label>
+            <input type="text" name="fullname" required><br>
+
+            <label for="username">Username:</label>
+            <input type="text" name="username" required><br>
+
+            <label for="email">Email ID:</label>
+            <input type="text" name="email" required><br>
+
+            <label for="password">Password:</label>
+            <input type="password" name="password" id="password" required><br>
+
+            <label for="confirmPassword">Confirm Password:</label>
+            <input type="password" name="confirmPassword" id="confirmPassword" required><br>
+
+            <label for="address">Address:</label>
+            <input type="text" name="address" required><br>
+
+            <label for="pincode">Pincode:</label>
+            <input type="text" name="pincode" required><br><br>
+
+            <input type="submit" value="Register" class="btn">
+        </form>
+    </div>
+
+    <script>
+        function validateForm() {
+            const password = document.getElementById("password").value;
+            const confirmPassword = document.getElementById("confirmPassword").value;
+
+            const pattern = /^(?=.*[A-Z])(?=.*\d)(?=.*[@$!%*?&])[A-Za-z\d@$!%*?&]{9,}$/;
+
+            if (!pattern.test(password)) {
+                alert("Password must be at least 9 characters long and include at least one number, one capital letter, and one special character.");
+                return false;
+            }
+
+            if (password !== confirmPassword) {
+                alert("Passwords do not match.");
+                return false;
+            }
+
+            return true;
+        }
+    </script>
+
+</body>
+</html>

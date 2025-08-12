@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Login</title>
+<link rel="stylesheet" href="form.css">
+<link rel="stylesheet" href="button.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>Login</h2>
+    <form action="LoginServlet" method="post">
+        <label for="username">Username:</label>
+        <input type="text" name="username" required><br><br>
+
+        <label for="password">Password:</label>
+        <input type="password" name="password" required><br><br>
+
+        <input type="submit" value="Login" class="btn">
+    </form>
+    <div class="forgot_pass">
+        <br>
+        <a href="forgot_password.html">Forgot Password?</a>
+    </div>
+</div>
+
+<div class="signup-container">
+    <p>Don't have an account? <a href="signup.html">Sign Up</a></p>
+</div>
+
+<script>
+    // Show logout success alert if redirected after logout
+    const urlParams = new URLSearchParams(window.location.search);
+    if (urlParams.get('msg') === 'loggedout') {
+        alert('You have been logged out successfully.');
+    }
+</script>
+
+</body>
+</html>

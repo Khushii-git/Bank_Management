@@ -1,0 +1,63 @@
+.<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Bank Withdrawal</title>
+    <link rel="stylesheet" href="Withdraw.css" />
+</head>
+<body>
+    <div class="container">
+        <h1>Withdraw Money</h1>
+        
+        <form id="withdrawalForm" method="post" action="WithdrawServlet">
+            <div class="form-group">
+                <label for="accountNumber">Account Number</label>
+                <input
+                    type="text"
+                    id="accountNumber"
+                    name="accountNumber"
+                    placeholder="Enter your account number"
+                    required
+                />
+            </div>
+            
+            <div class="form-group">
+                <label for="pin">PIN</label>
+                <input
+                    type="password"
+                    id="pin"
+                    name="pin"
+                    placeholder="Enter your 4-digit PIN"
+                    maxlength="4"
+                    required
+                />
+            </div>
+            
+            <div class="form-group">
+                <label for="amount">Amount to Withdraw ($)</label>
+                <input
+                    type="number"
+                    id="amount"
+                    name="amount"
+                    placeholder="Enter amount"
+                    min="1"
+                    required
+                />
+            </div>
+            
+            <button type="submit" class="btn">Withdraw</button>
+        </form>
+        
+         <div class="back-button-container">
+                <button class="back-btn" onclick="window.location.href='dashboard.jsp'"> Back to Dashboard</button>
+        </div>
+        
+        <div class="security-note">
+            Your transactions are secured with 256-bit encryption. Never share your PIN with anyone.
+        </div>
+        
+        <div id="transactionResult" class="result-message"></div>
+    </div>
+</body>
+</html>

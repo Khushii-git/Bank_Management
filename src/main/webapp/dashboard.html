@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MyBank Dashboard</title>
+  <link rel="stylesheet" href="Dashboard.css" />
+</head>
+<body>
+  <header class="navbar">
+    <h1 class="logo">MyBank</h1>
+    <nav class="nav-links">
+      <a href="transactionHistory.jsp">Transactions</a>
+      <a href="transfer.jsp">Transfer</a>
+      <a href="deposit.jsp">Deposit</a>
+      <a href="withdraw.jsp">Withdraw</a>
+      <a href="balance.jsp">Balance</a>
+      <a href="AddBankAccount.jsp">Add Account</a>
+      <a href="profile.jsp">Profile</a>
+      <a href="LogoutServlet">Logout</a>
+    </nav>
+  </header>
+
+  <main class="dashboard2-main">
+    <h2>Welcome!</h2>
+    <p>Select a service to continue:</p>
+
+    <div class="grid">
+      <a href="transactionHistory.jsp" class="box"><h3>Transaction History</h3></a>
+      <a href="transfer.jsp" class="box"><h3>Money Transfer</h3></a>
+      <a href="deposit.jsp" class="box"><h3>Deposit</h3></a>
+      <a href="withdraw.jsp" class="box"><h3>Withdraw</h3></a>
+      <a href="balance.jsp" class="box"><h3>Check Balance</h3></a>
+      <a href="AddBankAccount.jsp" class="box"><h3>Add Account</h3></a>
+      <a href="profile.jsp" class="box"><h3>Profile</h3></a>
+      <a href="LogoutServlet" class="box"><h3>Logout</h3></a>
+    </div>
+  </main>
+</body>
+</html>

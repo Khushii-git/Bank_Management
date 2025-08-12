@@ -1,0 +1,140 @@
+@charset "UTF-8";
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', 'Helvetica Neue', sans-serif;
+}
+
+body {
+  background: linear-gradient(to right, #eef2f3, #8e9eab);
+  min-height: 100vh;
+}
+
+
+.navbar {
+  background: linear-gradient(to right, #1f2937, #2c3e50);
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 40px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.logo {
+  font-size: 26px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.nav-links a {
+  margin: 0 15px;
+  color: #d1d5db;
+  text-decoration: none;
+  font-weight: 500;
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #00c2a8;
+}
+
+.nav-links a::after {
+  content: '';
+  height: 2px;
+  width: 0;
+  background-color: #00c2a8;
+  position: absolute;
+  bottom: -5px;
+  left: 0;
+  transition: width 0.3s;
+}
+
+.nav-links a:hover::after {
+  width: 100%;
+}
+
+
+.dashboard2-main {
+  padding: 50px 80px;
+  text-align: center;
+}
+
+.dashboard2-main h2 {
+  font-size: 32px;
+  margin-bottom: 10px;
+  color: #2c3e50;
+}
+
+.dashboard2-main p {
+  margin-bottom: 40px;
+  color: #555;
+  font-size: 16px;
+}
+
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 25px;
+}
+
+
+.box {
+  background: white;
+  padding: 35px 25px;
+  border-radius: 16px;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.08);
+  text-align: center;
+  transition: 0.4s ease-in-out;
+  cursor: pointer;
+  border: 2px solid transparent;
+  text-decoration: none;
+  color: inherit;
+  display: block; 
+}
+
+
+.box:focus,
+.box a:focus {
+  outline: none;
+  border: none;
+}
+
+
+.box:hover {
+  background: #00c2a8;
+  color: white;
+  transform: translateY(-8px) scale(1.02);
+  border: 2px solid white;
+}
+
+
+.box h3 {
+  margin-top: 12px;
+  font-size: 20px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+
+.box:hover h3 {
+  color: white;
+}
+
+.box a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.box a:visited {
+  color: inherit;
+}
+
+
+

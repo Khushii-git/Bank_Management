@@ -1,0 +1,66 @@
+@charset "UTF-8";
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    width: 300px;
+    margin: 60px auto 10px auto;
+    padding: 30px;
+    background-color: #fff;
+    border: 2px solid #007bff;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+
+h2 {
+    text-align: center;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+label {
+    font-weight: bold;
+}
+
+input[type="text"],
+input[type="password"] {
+    width: 100%;
+    padding: 10px;
+    font-weight: bold;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.signup-container {
+    width: 340px;
+    margin: 10px auto 0 auto; 
+    padding: 10px;
+    background-color: #fff;
+    border: 2px solid #007bff;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.signup-container a {
+    text-decoration: none;
+    color: #007bff;
+    font-weight: bold;
+    transition: none;
+}
+.forgot_pass{
+    text-align: center;
+}
+.forgot_pass a{
+    text-decoration: none;
+    color: #007bff;
+    font-weight: bold;
+    transition: none;
+}
+.signup-container a:hover {
+    color: #007bff;
+    text-decoration: none;
+}

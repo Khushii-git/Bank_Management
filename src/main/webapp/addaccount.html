@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Bank Account</title>
+    <link rel="stylesheet" href="AddAccount.css">
+<body>
+    <div class="bank-container">
+        <div class="bank-header">
+            <h1>Add New Bank Account</h1>
+            <p>Enter Bank account details</p>
+        </div>
+        
+        <form class="bank-form" action="AddAccountServlet" method="post">
+            <div class="form-group">
+                <label for="account-type">Account Type <span class="required">*</span></label>
+                <select id="account-type" name="accountType" class="form-control" required>
+                    <option value="" disabled selected>Select account type</option>
+                    <option value="savings">Savings Account</option>
+                    <option value="current">Current Account</option>
+                    <option value="salary">Salary Account</option>
+                </select>
+            </div>
+            
+            <div class="form-group">
+                <label for="bank-name">Bank Name <span class="required">*</span></label>
+                <input type="text" id="bank-name" name="bankName" class="form-control" placeholder="e.g. SBI, HDFC, ICICI" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="account-number">Account Number <span class="required">*</span></label>
+                <input type="text" id="account-number" name="accountNumber" class="form-control" placeholder="Enter account number" required>
+                <span class="hint">11-16 digits (no spaces)</span>
+            </div>
+            
+            <div class="form-group">
+                <label for="ifsc-code">IFSC Code <span class="required">*</span></label>
+                <input type="text" id="ifsc-code" name="ifscCode" class="form-control" placeholder="e.g. SBIN0001234" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="account-holder">Account Holder Name <span class="required">*</span></label>
+                <input type="text" id="account-holder" name="accountHolderName" class="form-control" placeholder="As per bank records" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="atm-pin">ATM PIN <span class="required">*</span></label>
+                <input type="password" id="atm-pin" name="atmPin" class="form-control" placeholder="4-digit PIN" maxlength="4" pattern="\d{4}" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="mobile-number">Registered Mobile <span class="required">*</span></label>
+                <div class="mobile-input">
+                    <span>+91</span>
+                    <input type="tel" id="mobile-number" name="mobileNumber" class="form-control" placeholder="9876543210" maxlength="10" required>
+                </div>
+            </div>
+            
+           
+            
+            <div class="form-group checkbox-group">
+                <input type="checkbox" id="terms-agree" name="terms" value="accepted" required>
+                <label for="terms-agree">I confirm I have authorization to link this account</label>
+            </div>
+            
+            <div class="form-actions">
+                <button type="submit" class="btn">Link Bank Account</button>
+            </div>
+            
+             <div class="back-button-container">
+                 <button onclick="window.location.href='dashboard.jsp';" class="btn back-btn">Back to Dashboard</button>
+            </div>
+        </form>
+      
+       
+    </div>
+</body>
+</html>
